@@ -1,7 +1,7 @@
 import logging
 from utils.log_utils import setup_logging
 
-logger = logging.getLogger(__name__)
+logger = logging.getLogger('Simulation')
 
 
 def main():

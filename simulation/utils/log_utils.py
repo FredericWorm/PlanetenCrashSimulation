@@ -45,7 +45,7 @@ def setup_logging(log_folder_path='logs', log_file_prefix='sim'):
     timestamp = datetime.datetime.now().strftime('%Y%m%d_%H%M%S')
     current_log_file_name = os.path.join(log_folder_path, f'{log_file_prefix}_{timestamp}.log')
 
-    logger = logging.getLogger()
+    logger = logging.getLogger('Simulation')
     logger.setLevel(logging.INFO)
 
     file_handler = logging.FileHandler(current_log_file_name)
