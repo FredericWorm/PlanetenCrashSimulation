@@ -1,2 +1,2 @@
 call venv\Scripts\activate.bat
-python simulation/main.py
+python simulation\main.py

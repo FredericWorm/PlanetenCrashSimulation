@@ -1,5 +1,6 @@
-# Generated logs
-logs/
+# Generated files
+plots/
+simulation_*.mp4
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
